@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<head>
+  <title>Amos Pizza</title>
+</head>
+<body>
+  <header>
+    <img
+      src="https://static.vecteezy.com/system/resources/previews/005/285/094/original/pizza-logo-with-illustration-a-piece-of-pizza-free-vector.jpg"
+      alt="Amos pizza logo"
+      id="header-img"
+      width="75px"
+    />
+    <h1 class="header-h1">Amos Pizza</h1>
+    <a href="#menu" class="nav_item">Menu</a>
+    <a href="#order-form" class="nav_item">Order Form</a>
+  </header>
+
+  <main>
+    <section>
+      <h2 id="menu">Menu</h2>
+      <section class="menu-section">
+        <article class="menu_item">
+          <img
+            src="https://www.chefspencil.com/wp-content/uploads/Neapolitan-Pizza.jpg.webp"
+            alt="Image of Neapolitan"
+            width="300px"
+            class="menu-img"
+          />
+          <h3 class="menu-h3">Neapolitan - <i>28,99£</i></h3>
+          <p class="menu-description">
+            Napoli is where it all started. Neapolitan pizza is the one
+            original. ıt was created in the 18th century in Naples, Italy and it
+            all because of poverty. The poor inhabitants of Naples came up with
+            something filling and delicious, but, most of all, affordable. So
+            pizza came to life, and thank God for that!
+          </p>
+        </article>
+
+        <article class="menu_item">
+          <img
+            src="https://www.chefspencil.com/wp-content/uploads/Pizza-Margherita.jpg.webp"
+            alt="Image of Margherita"
+            width="300px"
+            class="menu-img"
+          />
+          <h3 class="menu-h3">Margherita - <i>23,99£</i></h3>
+          <p class="menu-description">
+            The Margherita is Pomodoro or San Marzano tomatoes, mozzarella di
+            Buffala, extra virgin olive oil, and fresh basil, ingredients that
+            don’t compete with each other. Simple ingredients in an amazing
+            combo.
+          </p>
+        </article>
+
+        <article class="menu_item">
+          <img
+            src="https://www.chefspencil.com/wp-content/uploads/Marinara-Pizza.jpg.webp"
+            alt="Image of Margherita"
+            width="300px"
+            class="menu-img"
+          />
+          <h3 class="menu-h3">Marinara - <i>19,99£</i></h3>
+          <p class="menu-description">
+            Marinara started as a pizza for… well, sailors and fishermen.
+            Marinara is made with the usual pizza crust, Pomodoro, garlic,
+            oregano, extra virgin olive oil, and sometimes, anchovies. Cheap,
+            delicious, filling, and, boy oh boy, does it go well with rum or
+            wine!
+          </p>
+        </article>
+      </section>
+    </section>
+    <br />
+    <hr />
+
+    <section id="order-form">
+      <h2>Place Your Order</h2>
+      <form action="">
+        <input
+          type="number"
+          min="0"
+          placeholder="0"
+          id="Neapolitan "
+          value="0"
+        />
+        <label for="Neapolitan ">Neapolitan</label>
+        <br />
+
+        <input
+          type="number"
+          min="0"
+          placeholder="0"
+          id="Margherita "
+          value="0"
+        />
+        <label for="Margherita ">Margherita </label>
+        <br />
+        <input
+          type="number"
+          min="0"
+          placeholder="0"
+          id="Marinara  "
+          value="0"
+        />
+        <label for="Marinara  ">Marinara </label>
+        <br />
+        <br />
+        <label for="">To Go?<input type="radio" name="eat" /></label>
+        <label for="">Eat here?<input type="radio" name="eat" /></label>
+        <br />
+        <br />
+        <label for=""><input type="checkbox" />Extra Cheese</label>
+        <br />
+        <label for=""><input type="checkbox" />Extra Crust</label>
+        <br />
+        <label for=""><input type="checkbox" />Extra Tomato</label>
+        <br />
+        <br />
+        <label for="request">Request / Comment to the chef:</label>
+        <br />
+        <textarea
+          id="request"
+          cols="25"
+          rows="5"
+          placeholder="Feel free to make any requests!"
+        ></textarea>
+        <br />
+        <br />
+        <input type="submit" value="Go To Checkout" />
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>
+      Made with love by
+      <a href="https://www.codedex.io/@Onis" target="_blank">@Onis</a>
+    </p>
+  </footer>
+</body>
